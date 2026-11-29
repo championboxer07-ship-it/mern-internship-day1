@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APK Infotech - Full Stack Internship</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-900">
+
+    <header>
+        <div class="flex items-center justify-between p-4 bg-white border-b border-gray-300">
+            <div class="font-bold text-lg">My Portfolio</div>
+
+            <div class="flex gap-4">
+                <a href="#" class="hover:underline">Home</a>
+                <a href="#skills" class="hover:underline">Skills</a>
+                <a href="#contact" class="hover:underline">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section>
+            <h1 class="text-2xl font-bold p-4 text-center">
+                Welcome to My Portfolio
+            </h1>
+            <p class="text-center">I am an Information Technology Student.</p>
+        </section>
+
+        <!-- My Skills -->
+        <section id="skills" class="bg-white p-6 m-4 rounded-lg border border-gray-300">
+
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">
+                My Skills
+            </h2>
+
+            <p class="text-base text-gray-600">
+                HTML, CSS, Java and C Programming
+            </p>
+
+            <button class="bg-black text-white px-4 py-2 rounded-lg mt-4 hover:bg-gray-700">
+                View My Skills
+            </button>
+
+        </section>
+
+        <!-- Responsive Grid -->
+        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 p-6">
+
+            <div class="bg-white p-6 border border-gray-300 rounded-lg">
+                <h2 class="text-xl font-bold">HTML</h2>
+                <p>Learning web page structure.</p>
+            </div>
+
+            <div class="bg-white p-6 border border-gray-300 rounded-lg">
+                <h2 class="text-xl font-bold">CSS</h2>
+                <p>Learning web page styling.</p>
+            </div>
+
+            <div class="bg-white p-6 border border-gray-300 rounded-lg">
+                <h2 class="text-xl font-bold">JavaScript</h2>
+                <p>Learning web page interactivity.</p>
+            </div>
+
+        </section>
+
+        <!-- Student Registration Form -->
+        <section id="contact" class="bg-white p-6 m-4 rounded-lg border border-gray-300">
+
+            <h2 class="text-2xl font-bold mb-4">Student Registration Form</h2>
+
+            <form action="/submit" method="POST" class="space-y-4">
+
+                <div>
+                    <label for="fullName" class="block font-semibold mb-1">Full Name:</label>
+                    <input
+                        type="text"
+                        id="fullName"
+                        name="fullName"
+                        required
+                        placeholder="Enter your name"
+                        class="w-full p-3 border border-gray-300 rounded-lg">
+                </div>
+
+                <div>
+                    <label for="userEmail" class="block font-semibold mb-1">Email Address:</label>
+                    <input
+                        type="email"
+                        id="userEmail"
+                        name="userEmail"
+                        required
+                        placeholder="Enter your email"
+                        class="w-full p-3 border border-gray-300 rounded-lg">
+                </div>
+
+                <button type="submit" class="bg-black text-white px-6 py-3 rounded-lg hover:bg-gray-700">
+                    Submit Registration
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="text-center p-4">
+        <p>&copy; 2026 APK Infotech. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
